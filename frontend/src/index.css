@@ -3,11 +3,15 @@
 /* OM Ekdantay Electricals – brand colours, sampled from the shop-front poster.
    Token names (navy / section) are kept so existing class names keep working. */
 @theme {
-  --color-navy: #012681;        /* poster navy (headings, primary) */
-  --color-navy-dark: #00205b;   /* poster deep navy (footer / CTA bands) */
-  --color-brand-orange: #f98a04;/* poster orange (CTAs, highlights) */
+  --color-navy: #012681;
+  /* poster navy (headings, primary) */
+  --color-navy-dark: #00205b;
+  /* poster deep navy (footer / CTA bands) */
+  --color-brand-orange: #f98a04;
+  /* poster orange (CTAs, highlights) */
   --color-brand-orange-dark: #e07400;
-  --color-section: #fff7ec;     /* soft warm tint for section backgrounds */
+  --color-section: #fff7ec;
+  /* soft warm tint for section backgrounds */
 
   --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
 }
@@ -22,6 +26,7 @@ body {
     opacity: 0;
     transform: translateY(24px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
