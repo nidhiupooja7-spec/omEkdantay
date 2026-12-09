@@ -25,9 +25,9 @@ function Logo() {
     <Link to="/" className="flex items-center gap-2" aria-label="OM Ekdantay Electricals – Home">
       {!imgFailed ? (
         <img
-          src="/logo.png"
+          src="/image.png"
           alt="OM Ekdantay Electricals"
-          className="h-11 w-auto md:h-12"
+          className="h-11 w-auto md:h-20"
           onError={() => setImgFailed(true)}
         />
       ) : (
@@ -66,10 +66,9 @@ function Navbar() {
   }, [open])
 
   const linkClass = ({ isActive }) =>
-    `relative py-2 text-[15px] font-medium transition-colors after:absolute after:bottom-0 after:left-0 after:h-0.5 after:bg-brand-orange after:transition-all ${
-      isActive
-        ? 'text-brand-orange after:w-full'
-        : 'text-navy hover:text-brand-orange after:w-0 hover:after:w-full'
+    `relative py-2 text-[15px] font-medium transition-colors after:absolute after:bottom-0 after:left-0 after:h-0.5 after:bg-brand-orange after:transition-all ${isActive
+      ? 'text-brand-orange after:w-full'
+      : 'text-navy hover:text-brand-orange after:w-0 hover:after:w-full'
     }`
 
   return (
@@ -96,9 +95,8 @@ function Navbar() {
 
       {/* Main nav */}
       <nav
-        className={`border-b border-navy/5 bg-white transition-shadow ${
-          scrolled ? 'shadow-lg shadow-navy/10' : ''
-        }`}
+        className={`border-b border-navy/5 bg-white transition-shadow ${scrolled ? 'shadow-lg shadow-navy/10' : ''
+          }`}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-1.5 md:px-6">
           <Logo />
@@ -114,20 +112,6 @@ function Navbar() {
           </ul>
 
           <div className="flex items-center gap-3">
-            <Link
-              to="/login"
-              className="hidden items-center gap-1.5 rounded-md px-3 py-2 text-sm font-semibold text-navy transition hover:text-brand-orange sm:inline-flex"
-            >
-              <LogIn className="h-4 w-4" />
-              Login
-            </Link>
-            <Link
-              to="/signup"
-              className="hidden items-center gap-1.5 rounded-md border-2 border-navy px-4 py-1.5 text-sm font-semibold text-navy transition hover:bg-navy hover:text-white sm:inline-flex"
-            >
-              <UserPlus className="h-4 w-4" />
-              Sign Up
-            </Link>
             <Link
               to="/contact"
               className="hidden rounded-md bg-brand-orange px-5 py-2 text-sm font-semibold text-white shadow-md shadow-brand-orange/30 transition hover:bg-brand-orange-dark xl:inline-flex"
@@ -148,9 +132,8 @@ function Navbar() {
 
         {/* Mobile menu */}
         <div
-          className={`overflow-hidden border-t border-navy/5 bg-white transition-[max-height] duration-300 lg:hidden ${
-            open ? 'max-h-[calc(100vh-72px)]' : 'max-h-0'
-          }`}
+          className={`overflow-hidden border-t border-navy/5 bg-white transition-[max-height] duration-300 lg:hidden ${open ? 'max-h-[calc(100vh-72px)]' : 'max-h-0'
+            }`}
         >
           <ul className="flex flex-col px-4 py-3">
             {NAV_LINKS.map((link) => (
@@ -160,8 +143,7 @@ function Navbar() {
                   end={link.to === '/'}
                   onClick={() => setOpen(false)}
                   className={({ isActive }) =>
-                    `block rounded-md px-3 py-3 font-medium ${
-                      isActive ? 'bg-brand-orange/10 text-brand-orange' : 'text-navy hover:bg-section'
+                    `block rounded-md px-3 py-3 font-medium ${isActive ? 'bg-brand-orange/10 text-brand-orange' : 'text-navy hover:bg-section'
                     }`
                   }
                 >
@@ -177,22 +159,6 @@ function Navbar() {
             <a href={`mailto:${CONTACT.email}`} className="flex items-center gap-2">
               <Mail className="h-4 w-4 text-brand-orange" /> {CONTACT.email}
             </a>
-            <div className="mt-2 grid grid-cols-2 gap-3">
-              <Link
-                to="/login"
-                onClick={() => setOpen(false)}
-                className="flex items-center justify-center gap-1.5 rounded-md border-2 border-navy py-2.5 font-semibold text-navy"
-              >
-                <LogIn className="h-4 w-4" /> Login
-              </Link>
-              <Link
-                to="/signup"
-                onClick={() => setOpen(false)}
-                className="flex items-center justify-center gap-1.5 rounded-md bg-navy py-2.5 font-semibold text-white"
-              >
-                <UserPlus className="h-4 w-4" /> Sign Up
-              </Link>
-            </div>
             <Link
               to="/contact"
               onClick={() => setOpen(false)}
@@ -206,6 +172,5 @@ function Navbar() {
     </header>
   )
 }
-
 
 export default Navbar

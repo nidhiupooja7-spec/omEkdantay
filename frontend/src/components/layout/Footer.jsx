@@ -33,8 +33,8 @@ function Footer() {
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-8 sm:grid-cols-2 md:px-6 lg:grid-cols-12">
         {/* Brand */}
         <div className="lg:col-span-4">
-          <Link to="/" className="inline-block rounded-md bg-white p-1.5">
-            <img src="/logo.png" alt="OM Ekdantay Electricals" className="h-10 w-auto" />
+          <Link to="/" className="inline-block rounded-md p-1.5">
+            <img src="/image.png" alt="OM Ekdantay Electricals" className="h-20 w-auto" />
           </Link>
           <p className="mt-3 text-[13px] leading-relaxed">
             One of the leading companies in Pune for all LT &amp; HT electrical turnkey jobs since
