@@ -2,12 +2,14 @@ import { useEffect, useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { LogIn, Mail, MapPin, Menu, Phone, UserPlus, X, Zap } from 'lucide-react'
 
+import { resolveImage } from '../../services/api'
+
 const NAV_LINKS = [
   { label: 'Home', to: '/' },
   { label: 'About Us', to: '/about' },
   { label: 'Services', to: '/services' },
   { label: 'Projects', to: '/projects' },
-  { label: 'Products', to: '/products' },
+  // { label: 'Products', to: '/products' },
   { label: 'Contact Us', to: '/contact' },
 ]
 
@@ -25,7 +27,7 @@ function Logo() {
     <Link to="/" className="flex items-center gap-2" aria-label="OM Ekdantay Electricals – Home">
       {!imgFailed ? (
         <img
-          src="/image.png"
+          src={resolveImage('/image.png')}
           alt="OM Ekdantay Electricals"
           className="h-11 w-auto md:h-20"
           onError={() => setImgFailed(true)}

@@ -1,12 +1,15 @@
 import { Link } from 'react-router-dom'
 import { ChevronRight, ExternalLink, Mail, MapPin, Phone } from 'lucide-react'
 
+import { resolveImage } from '../../services/api'
+
 const QUICK_LINKS = [
-  { label: 'Home', to: '/' },
+  // { label: 'Home', to: '/' },
   { label: 'About Us', to: '/about' },
   { label: 'Services', to: '/services' },
   { label: 'Projects', to: '/projects' },
   { label: 'Products', to: '/products' },
+  { label: 'Gallery', to: '/gallery' },
   { label: 'Contact Us', to: '/contact' },
 ]
 
@@ -34,7 +37,7 @@ function Footer() {
         {/* Brand */}
         <div className="lg:col-span-4">
           <Link to="/" className="inline-block rounded-md p-1.5">
-            <img src="/image.png" alt="OM Ekdantay Electricals" className="h-20 w-auto" />
+            <img src={resolveImage('/image.png')} alt="OM Ekdantay Electricals" className="h-20 w-auto" />
           </Link>
           <p className="mt-3 text-[13px] leading-relaxed">
             One of the leading companies in Pune for all LT &amp; HT electrical turnkey jobs since

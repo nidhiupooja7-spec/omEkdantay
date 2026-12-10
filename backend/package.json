@@ -5,7 +5,7 @@
   "type": "module",
   "description": "OM Ekdantay Electricals - admin API (Express + MongoDB)",
   "scripts": {
-    "dev": "node --watch src/server.js",
+    "dev": "node --watch-path=src src/server.js",
     "start": "node src/server.js",
     "seed": "node src/seed/runSeed.js"
   },

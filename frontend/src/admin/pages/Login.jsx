@@ -16,6 +16,7 @@ import toast from 'react-hot-toast'
 
 import { getErrorMessage } from '../api'
 import { useAuth } from '../AuthContext'
+import { resolveImage } from '../../services/api'
 import { inputClass, labelClass } from '../components/Field'
 
 const FEATURES = [
@@ -78,7 +79,7 @@ function Login() {
 
         <Link to="/" className="flex items-center gap-3">
           <span className="flex h-14 w-14 items-center justify-center rounded-xl bg-white p-1.5">
-            <img src="/image.png" alt="OM Ekdantay Electricals" className="h-full w-full object-contain" />
+            <img src={resolveImage('/image.png')} alt="OM Ekdantay Electricals" className="h-full w-full object-contain" />
           </span>
           <span className="leading-tight">
             <span className="block text-lg font-extrabold tracking-wide">OM EKDANTAY</span>

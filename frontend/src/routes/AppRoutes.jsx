@@ -13,8 +13,10 @@ import SettingsAdmin from '../admin/pages/SettingsAdmin'
 import MainLayout from '../components/layout/MainLayout'
 import About from '../pages/About'
 import Contact from '../pages/Contact'
+import Gallery from '../pages/Gallery'
 import Home from '../pages/Home'
 import NotFound from '../pages/NotFound'
+import ProductDetails from '../pages/ProductDetails'
 import Products from '../pages/Products'
 import ProjectDetails from '../pages/ProjectDetails'
 import Projects from '../pages/Projects'
@@ -49,10 +51,16 @@ function AppRoutes() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<Services />} />
+        <Route
+          path="/services/control-panel-manufacturing"
+          element={<Navigate to="/services" replace />}
+        />
         <Route path="/services/:slug" element={<ServiceDetails />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/projects/:slug" element={<ProjectDetails />} />
         <Route path="/products" element={<Products />} />
+        <Route path="/products/:slug" element={<ProductDetails />} />
+        <Route path="/gallery" element={<Gallery />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
       </Route>

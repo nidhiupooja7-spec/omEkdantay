@@ -16,6 +16,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 
 import { api } from './api'
 import { useAuth } from './AuthContext'
+import { resolveImage } from '../services/api'
 
 const NAV_GROUPS = [
   {
@@ -57,7 +58,7 @@ function Brand() {
   return (
     <Link to="/admin" className="flex items-center gap-3 px-2">
       <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white p-1">
-        <img src="/image.png" alt="OM Ekdantay Electricals" className="h-full w-full object-contain" />
+        <img src={resolveImage('/image.png')} alt="OM Ekdantay Electricals" className="h-full w-full object-contain" />
       </span>
       <span className="leading-tight">
         <span className="block text-sm font-extrabold tracking-wide text-white">OM EKDANTAY</span>

@@ -4,9 +4,11 @@ import { Toaster } from 'react-hot-toast'
 import { AuthProvider } from './admin/AuthContext'
 import AppRoutes from './routes/AppRoutes'
 
+const routerBase = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '') || '/'
+
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={routerBase}>
       <AuthProvider>
         <AppRoutes />
         <Toaster
