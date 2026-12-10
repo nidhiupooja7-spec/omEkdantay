@@ -63,8 +63,14 @@ export function useContentItem(path, slug, fallback) {
         if (active && data) setItem(normalizeItem(data))
       })
       .catch((error) => {
-        // If the API says the item does not exist, do not keep stale fallback content.
-        if (active && error?.response?.status === 404) setItem(null)
+        // Only treat a real backend 404 as "not found".
+        // If API is unavailable/misconfigured (common on static hosting without backend),
+        // keep fallback content so detail pages still work.
+        const isApiNotFound =
+          error?.response?.status === 404 &&
+          typeof error?.response?.data?.message === 'string'
+
+        if (active && isApiNotFound) setItem(null)
       })
       .finally(() => {
         if (active) setLoading(false)
