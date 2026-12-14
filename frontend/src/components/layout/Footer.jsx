@@ -99,7 +99,8 @@ function Footer() {
               <Phone className="mt-0.5 h-5 w-5 shrink-0 text-brand-orange" />
               <span className="flex flex-col">
                 <a href="tel:+919890949777" className="hover:text-brand-orange">+91 98909 49777</a>
-                <a href="tel:+919130500032" className="hover:text-brand-orange">+91 91305 00032</a>
+
+                <a href="tel:+919405620777" className="hover:text-brand-orange">+91 94056 20777 </a>
               </span>
             </li>
             <li className="flex gap-3">

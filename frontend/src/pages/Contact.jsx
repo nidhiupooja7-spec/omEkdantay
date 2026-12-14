@@ -25,7 +25,7 @@ import { api, apiErrorMessage } from '../services/api'
 const CONTACT = {
   companyName: 'OM Ekdantay Electricals',
   phone: '9890949777',
-  phones: ['+91 98909 49777', '+91 91305 00032'],
+  phones: ['+91 98909 49777', '+91 9405620777 '],
   email: 'info@omekdantay.com',
   emails: ['info@omekdantay.com', 'omekdantay@gmail.com'],
   address:

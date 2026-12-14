@@ -4,7 +4,7 @@ export const defaultSettings = {
   address:
     'Morya Apartment, Shop No. 2, S.No. 156, P.No. 60, Bijalinagar, Chinchwad, Pune – 411033',
   principalContact: 'Amol Ashok Jagtap',
-  phones: ['+91 98909 49777', '+91 91305 00032'],
+  phones: ['+91 98909 49777', ''],
   emails: ['info@omekdantay.com', 'omekdantay@gmail.com'],
   whatsapp: '919890949777',
   mapEmbed:
